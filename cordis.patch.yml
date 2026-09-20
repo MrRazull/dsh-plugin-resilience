@@ -1,0 +1,40 @@
+# Автоматическая активация плагина при установке из папки или TGZ:
+#   dsh plugin --profile web add <путь-к-папке-или-tgz>
+- insert:
+    - id: llm-resilience
+      name: dsh-plugin-resilience
+      config:
+        # Базовые значения. Settings → Resilience может переопределить их live.
+        # Ограничение нагрузки на модель. Очередь создаётся автоматически.
+        rateLimit:
+          # false полностью отключает ограничитель скорости.
+          enabled: true
+          # Среднее число новых запросов в минуту для каждой модели/провайдера.
+          requestsPerMinute: 12
+          # Сколько запросов разрешено отправить сразу после простоя.
+          burst: 2
+          # Максимум одновременно выполняющихся запросов.
+          maxConcurrent: 2
+          # provider — отдельный лимит на провайдера; global — общий лимит.
+          scope: provider
+        # Автоматические повторы для 429, overloaded, 5xx, timeout и сетевых сбоев.
+        retry:
+          enabled: true
+          # Число повторов после первой неудачной попытки.
+          maxRetries: 6
+          # Пауза перед первым повтором, миллисекунды (5 секунд).
+          initialDelayMs: 5000
+          # Верхняя граница паузы между повторами (60 секунд).
+          maxDelayMs: 60000
+          # Случайное отклонение задержки ±15%, чтобы запросы не шли одновременно.
+          jitterRatio: 0.15
+          # Учитывать Retry-After, если его вернул сервер модели.
+          respectRetryAfter: true
+        # Публичный интернет-поиск через Bing RSS; отдельный API-ключ не нужен.
+        search:
+          enabled: true
+          # Это имя нужно указать как searchProvider в секции web.
+          providerId: resilience-bing
+          endpoint: https://www.bing.com/search
+          # Таймаут одного поискового запроса, миллисекунды.
+          timeoutMs: 30000
