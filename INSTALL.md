@@ -2,13 +2,19 @@
 
 ## 1. Установка готового пакета
 
-Скопируйте архив в стабильный каталог DSH без символа `+` в пути и выполните:
+[Скачайте dsh-plugin-resilience-0.2.1.tgz](https://github.com/MrRazull/dsh-plugin-resilience/releases/download/v0.2.1/dsh-plugin-resilience-0.2.1.tgz) и откройте PowerShell в папке загрузки. Сохраните пакет в постоянной папке без символа `+` в пути. Команды ниже используют профиль `web`.
 
 ```powershell
 $packageDir = Join-Path $env:USERPROFILE ".dsh\packages"
 New-Item -ItemType Directory -Path $packageDir -Force | Out-Null
 Copy-Item .\dsh-plugin-resilience-0.2.1.tgz $packageDir -Force
-dsh plugin --profile web remove dsh-plugin-resilience
+```
+
+**Только при обновлении** сохраните копию настроек профиля и удалите предыдущую версию командой `dsh plugin --profile web remove dsh-plugin-resilience`. При первой установке пропустите удаление.
+
+В том же окне PowerShell добавьте пакет и перезапустите DSH.
+
+```powershell
 dsh plugin --profile web add "$packageDir\dsh-plugin-resilience-0.2.1.tgz"
 ```
 

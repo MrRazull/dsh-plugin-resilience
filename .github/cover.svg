@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="196" viewBox="0 0 1040 196" role="img" aria-labelledby="name"><title id="name">Resilience · DEEPSEEK HARNESS</title>
+<defs><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#68e4d1" fill-opacity=".26"/></pattern><linearGradient id="wash" x1="0" x2="1"><stop stop-color="#102c34"/><stop offset="1" stop-color="#102c34" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="196" rx="19" fill="#102c34" fill-opacity="1" stroke="none" stroke-width="1"/>
+<rect x="498" y="0" width="542" height="196" rx="19" fill="url(#dot)" fill-opacity="1" stroke="none" stroke-width="1"/>
+<rect x="498" y="0" width="170" height="196" rx="0" fill="url(#wash)" fill-opacity="1" stroke="none" stroke-width="1"/>
+<rect x="43" y="41" width="26" height="6" rx="3" fill="#68e4d1" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="82" y="51" font-family="Segoe UI,Arial,DejaVu Sans,sans-serif" font-size="19" fill="#68e4d1" font-weight="600" letter-spacing="2.4">DEEPSEEK HARNESS</text>
+<text x="39" y="135" font-family="Segoe UI,Arial,DejaVu Sans,sans-serif" font-size="66" fill="#f9fbff" font-weight="700" letter-spacing="-1.7">Resilience</text>
+<rect x="603" y="32" width="65" height="24" rx="12" fill="#f9fbff" fill-opacity="0.14" stroke="none" stroke-width="1"/>
+<circle cx="618" cy="44" r="5" fill="#68e4d1" fill-opacity="1"/>
+<path d="M632 44h21" fill="none" stroke="#f9fbff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="86" width="65" height="24" rx="12" fill="#f9fbff" fill-opacity="0.14" stroke="none" stroke-width="1"/>
+<circle cx="618" cy="98" r="5" fill="#68e4d1" fill-opacity="1"/>
+<path d="M632 98h21" fill="none" stroke="#f9fbff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="140" width="65" height="24" rx="12" fill="#f9fbff" fill-opacity="0.14" stroke="none" stroke-width="1"/>
+<circle cx="618" cy="152" r="5" fill="#68e4d1" fill-opacity="1"/>
+<path d="M632 152h21" fill="none" stroke="#f9fbff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680 44h5q14 0 14 14v80q0 14-14 14h-5M680 98h57" fill="none" stroke="#68e4d1" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="699" cy="98" r="6" fill="#68e4d1" fill-opacity="1"/>
+<circle cx="795" cy="98" r="54" fill="#f9fbff" fill-opacity="0.09"/>
+<path d="M827 85a34 34 0 1 0-5 34M809 84l19 2 3-20" fill="none" stroke="#ffbc65" stroke-width="6" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M795 80v19l12 6" fill="none" stroke="#f9fbff" stroke-width="4" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M856 98h32m-9-9 9 9-9 9" fill="none" stroke="#68e4d1" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="936" cy="98" r="33" fill="#68e4d1" fill-opacity="1"/>
+<path d="M926 99l6 6 13-14" fill="none" stroke="#102c34" stroke-width="5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
